@@ -1,7 +1,7 @@
 # Image-to-Three.js miner
 
-Drafts are requested through the competition witness for each prompt image, rendered and compared with it;
-the closest candidates are reworked round by round and a single module comes back inside the per-prompt limits.
+Differently focused drafts are requested through the competition witness for each prompt image and rendered
+against it; the closest are reworked round by round with a photo-matching checklist, and one module comes back.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
